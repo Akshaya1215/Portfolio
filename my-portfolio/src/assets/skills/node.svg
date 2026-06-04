@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <filter id="neonGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="blur"></feGaussianBlur>
+      <feMerge>
+        <feMergeNode in="blur"></feMergeNode>
+        <feMergeNode in="SourceGraphic"></feMergeNode>
+      </feMerge>
+    </filter>
+
+    <linearGradient id="cyanGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF"></stop>
+      <stop offset="100%" stop-color="#00CFFF"></stop>
+    </linearGradient>
+  </defs>
+
+  <g filter="url(#neonGlow)">
+    <!-- Hexagon -->
+    <path d="M256 50
+         L400 131
+         L400 293
+         L256 374
+         L112 293
+         L112 131
+         Z" fill="none" stroke="url(#cyanGradient)" stroke-width="14" stroke-linejoin="round"></path>
+
+    <!-- Node.js Logo -->
+    <path d="M256 118
+         L335 163
+         L335 253
+         L256 298
+         L177 253
+         L177 163
+         Z" fill="none" stroke="url(#cyanGradient)" stroke-width="12" stroke-linejoin="round"></path>
+
+    <path d="M222 192
+         L222 246
+         M222 192
+         L256 211
+         M256 211
+         L256 264
+         M256 211
+         L290 192
+         M290 192
+         L290 246" fill="none" stroke="url(#cyanGradient)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"></path>
+  </g>
+</svg>
