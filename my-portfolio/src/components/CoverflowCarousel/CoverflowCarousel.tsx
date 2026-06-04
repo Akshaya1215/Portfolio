@@ -98,7 +98,7 @@ export default function CoverflowCarousel({ items }: Props) {
                 opacity: hidden ? 0 : isActive ? 1 : 0.38,
                 zIndex:  isActive ? 10 : 5 - Math.abs(offset),
               }}
-              transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
+              transition={{ duration: 0.7, ease: "easeOut" as const }}
               onClick={() => !isActive && setActive(index)}
               style={{ cursor: isActive ? 'default' : 'pointer' }}
             >

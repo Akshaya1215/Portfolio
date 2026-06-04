@@ -67,7 +67,7 @@ const cardVariants = {
   visible: (i: number) => ({
     opacity: 1,
     y: 0,
-    transition: { duration: 0.65, delay: i * 0.18, ease: [0.22, 1, 0.36, 1] },
+    transition: { duration: 0.65, delay: i * 0.18, ease: "easeOut" as const },
   }),
 }
 
@@ -82,7 +82,7 @@ export default function ExperienceSection() {
           initial={{ opacity: 0, x: -40 }}
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true, amount: 0.3 }}
-          transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
+          transition={{ duration: 0.7, ease: "easeOut" as const }}
         >
           <p className="exp-tag">EXPERIENCE</p>
           <h2 className="exp-heading">

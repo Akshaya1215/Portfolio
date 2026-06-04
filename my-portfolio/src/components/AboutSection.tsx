@@ -48,7 +48,7 @@ const techStack = [
 
 const fadeUp = (delay = 0) => ({
   hidden: { opacity: 0, y: 36 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.65, delay, ease: [0.22, 1, 0.36, 1] } },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.65, delay, ease: "easeOut" as const } },
 })
 
 export default function AboutSection() {
@@ -88,7 +88,7 @@ export default function AboutSection() {
               initial={{ opacity: 0, x: -28 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true, amount: 0.3 }}
-              transition={{ duration: 0.55, delay: i * 0.12, ease: [0.22, 1, 0.36, 1] }}
+              transition={{ duration: 0.55, delay: i * 0.12, ease: "easeOut" as const }}
             >
               <div className="about-tl-icon">{i + 1}</div>
               <div className="about-tl-content">

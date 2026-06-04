@@ -140,7 +140,7 @@ export default function PremiumSkillGalaxy() {
                   transition={{
                     delay: 0.12 + i * 0.07,
                     duration: 0.44,
-                    ease: [0.22, 1, 0.36, 1],
+                    ease: "easeOut" as const,
                   }}
                   whileHover={{
                     y: -5,
